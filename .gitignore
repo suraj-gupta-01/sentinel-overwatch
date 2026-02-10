@@ -1,0 +1,5 @@
+venv/
+frontend/node_modules/
+.venv/
+.env
+sentinel_config.json
